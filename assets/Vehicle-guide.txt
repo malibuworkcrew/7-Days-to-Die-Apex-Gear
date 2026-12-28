@@ -1,0 +1,30 @@
+Open Apex-Field-Guide.html locally to search all 168 workbench recipes.
+The Apex Composite Plate is available immediately at the workbench.
+Five plates take 10 forged steel, 3 mechanical parts, 2 electrical parts,
+5 scrap polymers and 2 glue. Equipment unlocks with ordinary magazines.
+
+For example, Harvesting Tools 85 unlocks the Redwood Chainsaw.
+Make three batches of plates, then use 12 plates, 8 motor tool parts,
+1 engine, 60 more forged steel and 1 legendary part for quality 1.
+At skill 100, you can craft quality 6. The workbench shows final costs.
+
+Apex is an extra equipment tier with normal quality 1–6 where applicable.
+It adds its own recipes and leaves your existing equipment unchanged.
+It uses original game models, teal inventory icons and English names.
+It does not change loot tables for ordinary containers or trader stock.
+There are no game DLLs or asset bundles in the mod.
+
+VEHICLES
+
+Each conversion consumes the corresponding vanilla vehicle item.
+Empty its storage, remove all mods and use up any fuel you want to keep
+before you pick it up. Fuel, mods, damage and cargo do not transfer.
+The new vehicle needs fuel, except for the bicycle. For a gyrocopter,
+give yourself a clear runway and room to gain speed before pitching up.
+
+           Vehicles skill   Storage slots   Durability   Mod slots
+Switchback       60              20            2250          3
+Courier          70              40            3000          4
+Pursuit          80              50            6000          5
+Bastion          95              90           12000          6
+Peregrine       100              70            5250          6

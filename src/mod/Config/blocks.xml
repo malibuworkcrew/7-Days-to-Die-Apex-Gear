@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<configs>
+  <append xpath="/blocks">
+    <block name="apexMeleeToolTorchMounted">
+      <property name="Extends" value="wallTorchLightPlayer"/>
+      <property name="CreativeMode" value="None"/>
+      <property name="CustomIcon" value="meleeToolTorch"/>
+      <property name="CustomIconTint" value="55E4CD"/>
+      <property name="HeatMapStrength" value=".5"/>
+      <property name="ActiveRadiusEffects" value="buffCampfireAOE,3"/>
+      <property name="DescriptionKey" value="apexMeleeToolTorchDesc"/>
+      <property name="CanPickup" value="true" param1="apexMeleeToolTorch"/>
+      <drop event="Destroy" name="apexMeleeToolTorch" count="1"/>
+    </block>
+    <block name="apexCandleMounted">
+      <property name="Extends" value="candleWallLightPlayer"/>
+      <property name="CreativeMode" value="None"/>
+      <property name="CustomIcon" value="candle"/>
+      <property name="CustomIconTint" value="55E4CD"/>
+      <property name="HeatMapStrength" value=".25"/>
+      <property name="ActiveRadiusEffects" value="buffCandleAOE,3"/>
+      <property name="DescriptionKey" value="apexCandleDesc"/>
+      <property name="CanPickup" value="true" param1="apexCandle"/>
+      <drop event="Destroy" name="apexCandle" count="1"/>
+    </block>
+  </append>
+</configs>

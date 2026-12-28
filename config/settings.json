@@ -1,0 +1,6 @@
+{
+  "platesPerBatch": 5,
+  "vehicleConversions": true,
+  "ammoRecipes": true,
+  "craftTimePercent": 100
+}

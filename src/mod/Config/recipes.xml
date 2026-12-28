@@ -1,0 +1,1680 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<configs>
+  <append xpath="/recipes">
+    <recipe name="resourceApexPlate" count="5" craft_time="25" craft_area="workbench" tags="workbenchCrafting">
+      <ingredient name="resourceForgedSteel" count="10"/>
+      <ingredient name="resourceMechanicalParts" count="3"/>
+      <ingredient name="resourceElectricParts" count="2"/>
+      <ingredient name="resourceScrapPolymers" count="5"/>
+      <ingredient name="resourceGlue" count="2"/>
+    </recipe>
+    <recipe name="apex9mm" count="20" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apex9mm">
+      <ingredient name="ammo9mmBulletAP" count="20"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apex44" count="20" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apex44">
+      <ingredient name="ammo44MagnumBulletAP" count="20"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apex762" count="20" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apex762">
+      <ingredient name="ammo762mmBulletAP" count="20"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexSlug" count="10" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexSlug">
+      <ingredient name="ammoShotgunSlug" count="10"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexArrow" count="10" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexArrow">
+      <ingredient name="ammoArrowSteelAP" count="10"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexBolt" count="10" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexBolt">
+      <ingredient name="ammoCrossbowBoltSteelAP" count="10"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexRocket" count="2" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexRocket">
+      <ingredient name="ammoRocketHE" count="2"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexTurretAmmo" count="30" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexTurretAmmo">
+      <ingredient name="ammoJunkTurretAP" count="30"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexThrownAmmoPipeBomb" count="3" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexThrownAmmoPipeBomb">
+      <ingredient name="thrownAmmoPipeBomb" count="3"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexThrownGrenadeContact" count="3" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexThrownGrenadeContact">
+      <ingredient name="thrownGrenadeContact" count="3"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexThrownGrenade" count="3" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexThrownGrenade">
+      <ingredient name="thrownGrenade" count="3"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexThrownTimedCharge" count="3" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexThrownTimedCharge">
+      <ingredient name="thrownTimedCharge" count="3"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexThrownDynamite" count="3" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexThrownDynamite">
+      <ingredient name="thrownDynamite" count="3"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexThrownAmmoMolotovCocktail" count="3" craft_time="12" craft_area="workbench" tags="workbenchCrafting,learnable,apexThrownAmmoMolotovCocktail">
+      <ingredient name="thrownAmmoMolotovCocktail" count="3"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexMeleeToolRepairT0StoneAxe" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolRepairT0StoneAxe">
+      <ingredient name="meleeToolAllSteelParts" count="2"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="12"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeToolRepairT0TazasStoneAxe" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolRepairT0TazasStoneAxe">
+      <ingredient name="meleeToolAllSteelParts" count="2"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="12"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeToolRepairT1ClawHammer" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolRepairT1ClawHammer">
+      <ingredient name="meleeToolAllSteelParts" count="2"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="12"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexRiveter" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexRiveter">
+      <ingredient name="meleeToolAxeT3ChainsawParts" count="8"/>
+      <ingredient name="resourceMechanicalParts" count="25"/>
+      <ingredient name="resourceForgedSteel" count="45"/>
+      <ingredient name="resourceApexPlate" count="10"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeToolAxeT1IronFireaxe" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolAxeT1IronFireaxe">
+      <ingredient name="meleeToolAllSteelParts" count="2"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="12"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexTimberline" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexTimberline">
+      <ingredient name="meleeToolAllSteelParts" count="4"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeToolPickT1IronPickaxe" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolPickT1IronPickaxe">
+      <ingredient name="meleeToolAllSteelParts" count="2"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="12"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexProspector" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexProspector">
+      <ingredient name="meleeToolAllSteelParts" count="4"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeToolShovelT0StoneShovel" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolShovelT0StoneShovel">
+      <ingredient name="meleeToolAllSteelParts" count="2"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="12"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeToolShovelT1IronShovel" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolShovelT1IronShovel">
+      <ingredient name="meleeToolAllSteelParts" count="2"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="12"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexTrencher" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexTrencher">
+      <ingredient name="meleeToolAllSteelParts" count="4"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexRedwood" count="1" craft_time="120" craft_area="workbench" tags="workbenchCrafting,learnable,apexRedwood">
+      <ingredient name="meleeToolAxeT3ChainsawParts" count="8"/>
+      <ingredient name="smallEngine" count="1"/>
+      <ingredient name="resourceForgedSteel" count="60"/>
+      <ingredient name="resourceApexPlate" count="12"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexBedrock" count="1" craft_time="120" craft_area="workbench" tags="workbenchCrafting,learnable,apexBedrock">
+      <ingredient name="meleeToolAxeT3ChainsawParts" count="8"/>
+      <ingredient name="smallEngine" count="1"/>
+      <ingredient name="resourceForgedSteel" count="60"/>
+      <ingredient name="resourceApexPlate" count="12"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeToolSalvageT1Wrench" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolSalvageT1Wrench">
+      <ingredient name="meleeToolAllSteelParts" count="2"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="12"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeToolSalvageT2Ratchet" count="1" craft_time="55" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolSalvageT2Ratchet">
+      <ingredient name="meleeToolAllSteelParts" count="4"/>
+      <ingredient name="resourceMechanicalParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexBreaker" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexBreaker">
+      <ingredient name="meleeToolAxeT3ChainsawParts" count="8"/>
+      <ingredient name="resourceMechanicalParts" count="25"/>
+      <ingredient name="resourceForgedSteel" count="45"/>
+      <ingredient name="resourceApexPlate" count="10"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceMechanicalParts,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnBladeT0BoneKnife" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnBladeT0BoneKnife">
+      <ingredient name="meleeWpnBladeT3MacheteParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnBladeT1HuntingKnife" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnBladeT1HuntingKnife">
+      <ingredient name="meleeWpnBladeT3MacheteParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnBladeT1CandyKnife" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnBladeT1CandyKnife">
+      <ingredient name="meleeWpnBladeT3MacheteParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexKukri" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexKukri">
+      <ingredient name="meleeWpnBladeT3MacheteParts" count="6"/>
+      <ingredient name="resourceForgedSteel" count="45"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="9"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnClubT0WoodenClub" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnClubT0WoodenClub">
+      <ingredient name="meleeWpnClubT3SteelClubParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnClubT1BaseballBat" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnClubT1BaseballBat">
+      <ingredient name="meleeWpnClubT3SteelClubParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnClubT1CandyClub" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnClubT1CandyClub">
+      <ingredient name="meleeWpnClubT3SteelClubParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexSlugger" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexSlugger">
+      <ingredient name="meleeWpnClubT3SteelClubParts" count="6"/>
+      <ingredient name="resourceForgedSteel" count="45"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="9"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnBatonT0PipeBaton" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnBatonT0PipeBaton">
+      <ingredient name="meleeWpnBatonT2StunBatonParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceElectricParts" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceElectricParts"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexArc" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexArc">
+      <ingredient name="meleeWpnBatonT2StunBatonParts" count="6"/>
+      <ingredient name="resourceForgedSteel" count="45"/>
+      <ingredient name="resourceElectricParts" count="15"/>
+      <ingredient name="resourceApexPlate" count="9"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceElectricParts"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnSpearT0StoneSpear" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnSpearT0StoneSpear">
+      <ingredient name="meleeWpnSpearT3SteelSpearParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnSpearT1IronSpear" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnSpearT1IronSpear">
+      <ingredient name="meleeWpnSpearT3SteelSpearParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexPike" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexPike">
+      <ingredient name="meleeWpnSpearT3SteelSpearParts" count="6"/>
+      <ingredient name="resourceForgedSteel" count="45"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="9"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnSledgeT0StoneSledgehammer" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnSledgeT0StoneSledgehammer">
+      <ingredient name="meleeWpnSledgeT3SteelSledgehammerParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnSledgeT1IronSledgehammer" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnSledgeT1IronSledgehammer">
+      <ingredient name="meleeWpnSledgeT3SteelSledgehammerParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMaul" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMaul">
+      <ingredient name="meleeWpnSledgeT3SteelSledgehammerParts" count="6"/>
+      <ingredient name="resourceForgedSteel" count="45"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="9"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnKnucklesT0LeatherKnuckles" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnKnucklesT0LeatherKnuckles">
+      <ingredient name="meleeWpnKnucklesT3SteelKnucklesParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeWpnKnucklesT1IronKnuckles" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeWpnKnucklesT1IronKnuckles">
+      <ingredient name="meleeWpnKnucklesT3SteelKnucklesParts" count="3"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexBrawler" count="1" craft_time="75" craft_area="workbench" tags="workbenchCrafting,learnable,apexBrawler">
+      <ingredient name="meleeWpnKnucklesT3SteelKnucklesParts" count="6"/>
+      <ingredient name="resourceForgedSteel" count="45"/>
+      <ingredient name="resourceLeather" count="15"/>
+      <ingredient name="resourceApexPlate" count="9"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceLeather"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexMeleeToolFlashlight02" count="1" craft_time="15" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolFlashlight02">
+      <ingredient name="meleeToolFlashlight02" count="1"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+    </recipe>
+    <recipe name="apexMeleeToolTorch" count="1" craft_time="15" craft_area="workbench" tags="workbenchCrafting,learnable,apexMeleeToolTorch">
+      <ingredient name="meleeToolTorch" count="1"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexLineworker" count="1" craft_time="15" craft_area="workbench" tags="workbenchCrafting,learnable,apexLineworker">
+      <ingredient name="meleeToolWireTool" count="1"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+    </recipe>
+    <recipe name="apexRoller" count="1" craft_time="15" craft_area="workbench" tags="workbenchCrafting,learnable,apexRoller">
+      <ingredient name="meleeToolPaintTool" count="1"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexGunHandgunT0PipePistol" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunHandgunT0PipePistol">
+      <ingredient name="gunHandgunT1PistolParts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunHandgunT1Pistol" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunHandgunT1Pistol">
+      <ingredient name="gunHandgunT1PistolParts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexHornet" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexHornet">
+      <ingredient name="gunHandgunT1PistolParts" count="11"/>
+      <ingredient name="resourceForgedSteel" count="110"/>
+      <ingredient name="resourceSpring" count="22"/>
+      <ingredient name="resourceApexPlate" count="11"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunHandgunT2Magnum44" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunHandgunT2Magnum44">
+      <ingredient name="gunHandgunT1PistolParts" count="7"/>
+      <ingredient name="resourceForgedSteel" count="70"/>
+      <ingredient name="resourceSpring" count="14"/>
+      <ingredient name="resourceApexPlate" count="7"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexCondor" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexCondor">
+      <ingredient name="gunHandgunT1PistolParts" count="11"/>
+      <ingredient name="resourceForgedSteel" count="110"/>
+      <ingredient name="resourceSpring" count="22"/>
+      <ingredient name="resourceApexPlate" count="11"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunShotgunT0PipeShotgun" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunShotgunT0PipeShotgun">
+      <ingredient name="gunShotgunT1DoubleBarrelParts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunShotgunT1DoubleBarrel" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunShotgunT1DoubleBarrel">
+      <ingredient name="gunShotgunT1DoubleBarrelParts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunShotgunT2PumpShotgun" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunShotgunT2PumpShotgun">
+      <ingredient name="gunShotgunT1DoubleBarrelParts" count="7"/>
+      <ingredient name="resourceForgedSteel" count="70"/>
+      <ingredient name="resourceSpring" count="14"/>
+      <ingredient name="resourceApexPlate" count="7"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexTempest" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexTempest">
+      <ingredient name="gunShotgunT1DoubleBarrelParts" count="11"/>
+      <ingredient name="resourceForgedSteel" count="110"/>
+      <ingredient name="resourceSpring" count="22"/>
+      <ingredient name="resourceApexPlate" count="11"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunRifleT0PipeRifle" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunRifleT0PipeRifle">
+      <ingredient name="gunRifleT1HuntingRifleParts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunRifleT1HuntingRifle" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunRifleT1HuntingRifle">
+      <ingredient name="gunRifleT1HuntingRifleParts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunRifleT2LeverActionRifle" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunRifleT2LeverActionRifle">
+      <ingredient name="gunRifleT1HuntingRifleParts" count="7"/>
+      <ingredient name="resourceForgedSteel" count="70"/>
+      <ingredient name="resourceSpring" count="14"/>
+      <ingredient name="resourceApexPlate" count="7"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexLongshot" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexLongshot">
+      <ingredient name="gunRifleT1HuntingRifleParts" count="11"/>
+      <ingredient name="resourceForgedSteel" count="110"/>
+      <ingredient name="resourceSpring" count="22"/>
+      <ingredient name="resourceApexPlate" count="11"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunMGT0PipeMachineGun" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunMGT0PipeMachineGun">
+      <ingredient name="gunMGT1AK47Parts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunMGT1AK47" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunMGT1AK47">
+      <ingredient name="gunMGT1AK47Parts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunMGT2TacticalAR" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunMGT2TacticalAR">
+      <ingredient name="gunMGT1AK47Parts" count="7"/>
+      <ingredient name="resourceForgedSteel" count="70"/>
+      <ingredient name="resourceSpring" count="14"/>
+      <ingredient name="resourceApexPlate" count="7"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexBarrage" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexBarrage">
+      <ingredient name="gunMGT1AK47Parts" count="11"/>
+      <ingredient name="resourceForgedSteel" count="110"/>
+      <ingredient name="resourceSpring" count="22"/>
+      <ingredient name="resourceApexPlate" count="11"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexLongTom" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexLongTom">
+      <ingredient name="gunExplosivesT3RocketLauncherParts" count="11"/>
+      <ingredient name="resourceForgedSteel" count="110"/>
+      <ingredient name="resourceSpring" count="22"/>
+      <ingredient name="resourceApexPlate" count="11"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunBowT0PrimitiveBow" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunBowT0PrimitiveBow">
+      <ingredient name="gunBowT1WoodenBowParts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunBowT1WoodenBow" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunBowT1WoodenBow">
+      <ingredient name="gunBowT1WoodenBowParts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexKestrel" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexKestrel">
+      <ingredient name="gunBowT1WoodenBowParts" count="11"/>
+      <ingredient name="resourceForgedSteel" count="110"/>
+      <ingredient name="resourceSpring" count="22"/>
+      <ingredient name="resourceApexPlate" count="11"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexGunBowT1IronCrossbow" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexGunBowT1IronCrossbow">
+      <ingredient name="gunBowT1WoodenBowParts" count="4"/>
+      <ingredient name="resourceForgedSteel" count="40"/>
+      <ingredient name="resourceSpring" count="8"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexOsprey" count="1" craft_time="100" craft_area="workbench" tags="workbenchCrafting,learnable,apexOsprey">
+      <ingredient name="gunBowT1WoodenBowParts" count="11"/>
+      <ingredient name="resourceForgedSteel" count="110"/>
+      <ingredient name="resourceSpring" count="22"/>
+      <ingredient name="resourceApexPlate" count="11"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceSpring"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexBailer" count="1" craft_time="15" craft_area="workbench" tags="workbenchCrafting,learnable,apexBailer">
+      <ingredient name="bucketEmpty" count="1"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexBailerFull" count="1" craft_time="15" craft_area="workbench" tags="workbenchCrafting,learnable,apexBailerFull">
+      <ingredient name="bucketRiverWater" count="1"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexCandle" count="1" craft_time="15" craft_area="workbench" tags="workbenchCrafting,learnable,apexCandle">
+      <ingredient name="candle" count="1"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+    </recipe>
+    <recipe name="apexGatekeeperSledge" count="1" craft_time="110" craft_area="workbench" tags="workbenchCrafting,learnable,apexGatekeeperSledge">
+      <ingredient name="gunBotRoboticsParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="50"/>
+      <ingredient name="resourceElectricParts" count="30"/>
+      <ingredient name="resourceApexPlate" count="12"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceElectricParts"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexWatchtowerTurret" count="1" craft_time="110" craft_area="workbench" tags="workbenchCrafting,learnable,apexWatchtowerTurret">
+      <ingredient name="gunBotRoboticsParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="50"/>
+      <ingredient name="resourceElectricParts" count="30"/>
+      <ingredient name="resourceApexPlate" count="12"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceElectricParts"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="apexLifelineDrone" count="1" craft_time="110" craft_area="workbench" tags="workbenchCrafting,learnable,apexLifelineDrone">
+      <ingredient name="gunBotRoboticsParts" count="8"/>
+      <ingredient name="resourceForgedSteel" count="50"/>
+      <ingredient name="resourceElectricParts" count="30"/>
+      <ingredient name="resourceApexPlate" count="12"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceForgedSteel,resourceElectricParts"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexPrimitiveHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexPrimitiveHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="8"/>
+      <ingredient name="resourceForgedSteel" count="10"/>
+      <ingredient name="resourceApexPlate" count="2"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexPrimitiveOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexPrimitiveOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="8"/>
+      <ingredient name="resourceForgedSteel" count="10"/>
+      <ingredient name="resourceApexPlate" count="2"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexPrimitiveGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexPrimitiveGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="8"/>
+      <ingredient name="resourceForgedSteel" count="10"/>
+      <ingredient name="resourceApexPlate" count="2"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexPrimitiveBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexPrimitiveBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="8"/>
+      <ingredient name="resourceForgedSteel" count="10"/>
+      <ingredient name="resourceApexPlate" count="2"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLumberjackHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLumberjackHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLumberjackOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLumberjackOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLumberjackGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLumberjackGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLumberjackBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLumberjackBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexPreacherHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexPreacherHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexPreacherOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexPreacherOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexPreacherGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexPreacherGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexPreacherBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexPreacherBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRogueHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRogueHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRogueOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRogueOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRogueGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRogueGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRogueBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRogueBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexAthleticHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexAthleticHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexAthleticOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexAthleticOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexAthleticGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexAthleticGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexAthleticBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexAthleticBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexEnforcerHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexEnforcerHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexEnforcerOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexEnforcerOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexEnforcerGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexEnforcerGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexEnforcerBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexEnforcerBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexFarmerHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexFarmerHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexFarmerOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexFarmerOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexFarmerGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexFarmerGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexFarmerBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexFarmerBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexBikerHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexBikerHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexBikerOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexBikerOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexBikerGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexBikerGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexBikerBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexBikerBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexScavengerHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexScavengerHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexScavengerOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexScavengerOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexScavengerGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexScavengerGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexScavengerBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexScavengerBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRangerHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRangerHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRangerOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRangerOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRangerGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRangerGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRangerBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRangerBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexCommandoHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexCommandoHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexCommandoOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexCommandoOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexCommandoGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexCommandoGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexCommandoBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexCommandoBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexAssassinHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexAssassinHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexAssassinOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexAssassinOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexAssassinGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexAssassinGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexAssassinBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexAssassinBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="20"/>
+      <ingredient name="resourceForgedSteel" count="25"/>
+      <ingredient name="resourceApexPlate" count="5"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexMinerHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexMinerHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexMinerOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexMinerOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexMinerGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexMinerGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexMinerBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexMinerBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexNomadHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexNomadHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexNomadOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexNomadOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexNomadGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexNomadGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexNomadBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexNomadBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexNerdHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexNerdHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexNerdOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexNerdOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexNerdGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexNerdGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexNerdBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexNerdBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRaiderHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRaiderHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRaiderOutfit" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRaiderOutfit">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRaiderGloves" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRaiderGloves">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexRaiderBoots" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexRaiderBoots">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceForgedSteel" count="30"/>
+      <ingredient name="resourceApexPlate" count="6"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexSantaHatHelmet" count="1" craft_time="70" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexSantaHatHelmet">
+      <ingredient name="resourceArmorCraftingKit" count="3"/>
+      <ingredient name="resourceLeather" count="16"/>
+      <ingredient name="resourceForgedSteel" count="20"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceArmorCraftingKit,resourceLeather,resourceForgedSteel"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerHeadT1" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerHeadT1">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerHeadT2" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerHeadT2">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="2"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerHead" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerHead">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerOutfitT1" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerOutfitT1">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerOutfitT2" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerOutfitT2">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="2"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerOutfit" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerOutfit">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerHandsT1" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerHandsT1">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerHandsT2" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerHandsT2">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="2"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerHands" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerHands">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerFeetT1" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerFeetT1">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="1"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerFeetT2" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerFeetT2">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="2"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexLinerFeet" count="1" craft_time="38" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexLinerFeet">
+      <ingredient name="resourceSewingKit" count="4"/>
+      <ingredient name="resourceCloth" count="30"/>
+      <ingredient name="resourceScrapPolymers" count="10"/>
+      <ingredient name="resourceApexPlate" count="3"/>
+      <ingredient name="resourceLegendaryParts" count="0"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceCloth,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexBackpackSmall" count="1" craft_time="90" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexBackpackSmall">
+      <ingredient name="resourceSewingKit" count="8"/>
+      <ingredient name="resourceLeather" count="24"/>
+      <ingredient name="resourceScrapPolymers" count="32"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceLeather,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexBackpackMedium" count="1" craft_time="90" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexBackpackMedium">
+      <ingredient name="resourceSewingKit" count="11"/>
+      <ingredient name="resourceLeather" count="42"/>
+      <ingredient name="resourceScrapPolymers" count="56"/>
+      <ingredient name="resourceApexPlate" count="7"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceLeather,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="armorApexBackpackLarge" count="1" craft_time="90" craft_area="workbench" tags="workbenchCrafting,learnable,armorApexBackpackLarge">
+      <ingredient name="resourceSewingKit" count="14"/>
+      <ingredient name="resourceLeather" count="60"/>
+      <ingredient name="resourceScrapPolymers" count="80"/>
+      <ingredient name="resourceApexPlate" count="10"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+      <effect_group>
+        <passive_effect name="CraftingIngredientCount" operation="perc_add" level="2,3,4,5,6" value=".1,.2,.3,.4,.5" tags="resourceSewingKit,resourceLeather,resourceScrapPolymers"/>
+        <passive_effect name="CraftingIngredientCount" operation="base_add" level="6" value="1" tags="resourceLegendaryParts"/>
+      </effect_group>
+    </recipe>
+    <recipe name="vehicleApexBicyclePlaceable" count="1" craft_time="220" craft_area="workbench" tags="workbenchCrafting,learnable,vehicleApexBicyclePlaceable">
+      <ingredient name="vehicleBicyclePlaceable" count="1"/>
+      <ingredient name="resourceApexPlate" count="4"/>
+      <ingredient name="resourceMechanicalParts" count="10"/>
+    </recipe>
+    <recipe name="vehicleApexMinibikePlaceable" count="1" craft_time="240" craft_area="workbench" tags="workbenchCrafting,learnable,vehicleApexMinibikePlaceable">
+      <ingredient name="vehicleMinibikePlaceable" count="1"/>
+      <ingredient name="resourceApexPlate" count="7"/>
+      <ingredient name="resourceMechanicalParts" count="15"/>
+      <ingredient name="resourceElectricParts" count="8"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+    </recipe>
+    <recipe name="vehicleApexMotorcyclePlaceable" count="1" craft_time="260" craft_area="workbench" tags="workbenchCrafting,learnable,vehicleApexMotorcyclePlaceable">
+      <ingredient name="vehicleMotorcyclePlaceable" count="1"/>
+      <ingredient name="resourceApexPlate" count="12"/>
+      <ingredient name="resourceMechanicalParts" count="25"/>
+      <ingredient name="resourceElectricParts" count="15"/>
+      <ingredient name="resourceLegendaryParts" count="1"/>
+    </recipe>
+    <recipe name="vehicleApexTruck4x4Placeable" count="1" craft_time="290" craft_area="workbench" tags="workbenchCrafting,learnable,vehicleApexTruck4x4Placeable">
+      <ingredient name="vehicleTruck4x4Placeable" count="1"/>
+      <ingredient name="resourceApexPlate" count="24"/>
+      <ingredient name="resourceMechanicalParts" count="45"/>
+      <ingredient name="resourceElectricParts" count="25"/>
+      <ingredient name="resourceLegendaryParts" count="2"/>
+    </recipe>
+    <recipe name="vehicleApexGyrocopterPlaceable" count="1" craft_time="300" craft_area="workbench" tags="workbenchCrafting,learnable,vehicleApexGyrocopterPlaceable">
+      <ingredient name="vehicleGyrocopterPlaceable" count="1"/>
+      <ingredient name="resourceApexPlate" count="30"/>
+      <ingredient name="resourceMechanicalParts" count="50"/>
+      <ingredient name="resourceElectricParts" count="40"/>
+      <ingredient name="resourceLegendaryParts" count="3"/>
+    </recipe>
+  </append>
+</configs>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<configs>
+  <append xpath="/entity_classes">
+    <entity_class name="apexGatekeeperSledgeDeployed" extends="junkTurretSledge">
+      <property name="WakeUpTime" value="0.25"/>
+      <property name="MaxDistance" value="2.4"/>
+    </entity_class>
+    <entity_class name="apexWatchtowerTurretDeployed" extends="junkTurretGun">
+      <property name="WakeUpTime" value="0.25"/>
+      <property name="MaxDistance" value="18"/>
+      <property name="YawRange" value="120"/>
+      <property name="RaySpread" value="4"/>
+    </entity_class>
+    <entity_class name="vehicleApexBicycle" extends="vehicleBicycle">
+      <property name="LootList" value="vehicleApexBicycle"/>
+    </entity_class>
+    <entity_class name="vehicleApexMinibike" extends="vehicleMinibike">
+      <property name="LootList" value="vehicleApexMinibike"/>
+    </entity_class>
+    <entity_class name="vehicleApexMotorcycle" extends="vehicleMotorcycle">
+      <property name="LootList" value="vehicleApexMotorcycle"/>
+    </entity_class>
+    <entity_class name="vehicleApexTruck4x4" extends="vehicleTruck4x4">
+      <property name="LootList" value="vehicleApexTruck4x4"/>
+    </entity_class>
+    <entity_class name="vehicleApexGyrocopter" extends="vehicleGyrocopter">
+      <property name="LootList" value="vehicleApexGyrocopter"/>
+    </entity_class>
+  </append>
+</configs>

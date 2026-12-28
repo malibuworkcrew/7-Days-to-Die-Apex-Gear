@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<configs>
+  <append xpath="/lootcontainers">
+    <lootcontainer name="vehicleApexBicycle" count="0" size="10,2" open_time="0" sound_open="UseActions/open_shopping_basket" sound_close="UseActions/close_shopping_basket" loot_quality_template="qualBaseTemplate"/>
+    <lootcontainer name="vehicleApexMinibike" count="0" size="10,4" open_time="0" sound_open="UseActions/open_shopping_basket" sound_close="UseActions/close_shopping_basket" loot_quality_template="qualBaseTemplate"/>
+    <lootcontainer name="vehicleApexMotorcycle" count="0" size="10,5" open_time="0" sound_open="UseActions/vehicle_storage_open" sound_close="UseActions/vehicle_storage_close" loot_quality_template="qualBaseTemplate"/>
+    <lootcontainer name="vehicleApexTruck4x4" count="0" size="10,9" open_time="0" sound_open="UseActions/vehicle_storage_open" sound_close="UseActions/vehicle_storage_close" loot_quality_template="qualBaseTemplate"/>
+    <lootcontainer name="vehicleApexGyrocopter" count="0" size="10,7" open_time="0" sound_open="UseActions/vehicle_storage_open" sound_close="UseActions/vehicle_storage_close" loot_quality_template="qualBaseTemplate"/>
+  </append>
+</configs>

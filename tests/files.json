@@ -1,0 +1,19 @@
+{
+  "assets/Apex-Field-Guide.html": "796bb4bf4ffe7be99170d280a7deef4356277ebcd767be281053faf11c69a193",
+  "assets/Vehicle-guide.txt": "1cff1f743834aee5ce41028cc0dd3643c6ffe163cbd80bd229f2e4ce7ba8ed53",
+  "config/settings.json": "82437029b3966b52988087a0124285bc6395f17f1cd6945e0f955d249c1cfa09",
+  "scripts/manage.py": "3149a3579c6d9cfcdedbe659c5e569b33ac6cacc876495515ddb51405dd62583",
+  "scripts/manifest.py": "809394c6a78128df77f65f7cfcc98cde0b8309827c10f0643bd1fad5d367476a",
+  "scripts/pack.py": "1983beae8f9e9286858195113f2a6315b2ee669aad37ed9f56e9ab321788331c",
+  "scripts/start.ps1": "56c8dd7cbd0b395d99b1711a496020aea9d7ef74838c7a49fc1ad5f4e2fea203",
+  "src/mod/Config/Localization.csv": "e0e3ee369440d12810dcb42a72ab92cd51b53aa705373341c16263e2d0addea8",
+  "src/mod/Config/blocks.xml": "d174169683d5e4b9bb690a6a63880ed0cecab9ab88fa0c8d5dbb3dc56fd5baf6",
+  "src/mod/Config/entityclasses.xml": "fff667d93d772503942ea2f8318be32fdd621e1c46f5b6629fbb8b9eccf78749",
+  "src/mod/Config/item_modifiers.xml": "66b6e962a4b8f7a65afeed4b7d3ef96dfc342ea0b5bc0fca949bfc7e640a4bc5",
+  "src/mod/Config/items.xml": "9d4f930455ef3a33df15ffb8f73b93c688bd3f82ce883a159680bf17247380bb",
+  "src/mod/Config/loot.xml": "af418ffb6d33011801e6a72e60a9139538b38110d8721add6e77def89c1d4a68",
+  "src/mod/Config/progression.xml": "fd8acd7e612f31ab054c52347de81c15da21c6a1b2791e5155ce431a6d2e5057",
+  "src/mod/Config/recipes.xml": "95012c3f1150a981469dc88c16891e97685026597e0847b2bafb1a756c5cadb1",
+  "src/mod/Config/vehicles.xml": "3ec1b87e6ae3b6d96a836e4fb62d20e16dd1a250cb4d70656d1e7d76f251f879",
+  "src/mod/ModInfo.xml": "2065ec15379bcf08d2201f003b09d07eb6e36191df3ab6fe115f368654688472"
+}

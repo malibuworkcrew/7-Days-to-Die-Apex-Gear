@@ -1,0 +1,81 @@
+{
+  "id": "apex",
+  "version": "1.0.0-beta.1",
+  "payloadVersion": "1.0.0",
+  "mods": "Mods",
+  "platform": "profiles",
+  "settings": {
+    "platesPerBatch": [
+      5,
+      [
+        1,
+        50
+      ],
+      "Composite Plates per batch."
+    ],
+    "vehicleConversions": [
+      true,
+      null,
+      "Enable five conversion recipes. Vehicle definitions stay loaded."
+    ],
+    "ammoRecipes": [
+      true,
+      null,
+      "Enable bulk recipes that consume stock ammunition."
+    ],
+    "craftTimePercent": [
+      100,
+      [
+        10,
+        500
+      ],
+      "Crafting time as a percentage, except plates."
+    ]
+  },
+  "identity": "ModInfo.xml",
+  "game": "7 Days to Die",
+  "title": "Apex Gear",
+  "repo": "7-Days-to-Die-Apex-Gear",
+  "slug": "Apex-Gear",
+  "app": "251570",
+  "folder": "ApexGear",
+  "process": [
+    "7DaysToDie.exe"
+  ],
+  "folders": [
+    "7 Days to Die"
+  ],
+  "markers": [
+    "7DaysToDie.exe"
+  ],
+  "topics": [
+    "7-days-to-die",
+    "game-mod",
+    "modding",
+    "survival",
+    "crafting",
+    "xml",
+    "xpath"
+  ],
+  "build": "V3.5.0 b16 • Steam 27246757",
+  "description": "7 Days to Die | Apex Gear | Craft 168 workbench recipes across tools, weapons, armor, ammunition, robotics and five vehicle upgrades.",
+  "features": "Craft 168 workbench recipes across tools, weapons, armor, ammunition, robotics and five vehicle upgrades.",
+  "dependency": "Native XML modlets. No extra loader.",
+  "first": "Search for Apex at a workbench. Start with Composite Plates. Harvesting Tools 85 unlocks the Redwood Chainsaw. Convert a bicycle, minibike, motorcycle, 4x4 or gyrocopter to Switchback, Courier, Pursuit, Bastion or Peregrine. See the field guide for costs and unlocks.",
+  "conflict": "Avoid other ApexGear copies, overhauls that replace progression and mods that redefine vehicle or item IDs.",
+  "coop": "Match host and client versions and settings. Dedicated servers require their active user data folder.",
+  "saves": "Try a new Creative world first. Placed blocks, equipment and vehicles depend on the mod.",
+  "limits": "Empty vehicles before converting. Fuel, cargo and attachments do not transfer. Game model references require the stock assets.",
+  "plan": "Drive and fly all conversions, check storage and test a server restart.",
+  "change": "Craft 168 workbench recipes across tools, weapons, armor, ammunition, robotics and five vehicle upgrades.",
+  "profile": [
+    "APPDATA",
+    "7DaysToDie"
+  ],
+  "mac": "7DaysToDie",
+  "unique": "value=\"ApexGear\"",
+  "profileNames": [
+    "7daystodie",
+    "7daystodie"
+  ]
+}
